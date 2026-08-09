@@ -350,8 +350,15 @@ PYTHON=/opt/python3.11/bin/python3
 
 ## 문서
 
+설치하고 운영하는 쪽과 도구를 쓰는 쪽을 나눠 정리해 두었습니다. 이 README가
+옵션 하나하나를 훑는다면, 아래 두 문서는 각자의 자리에서 무엇을 어떤 순서로
+하면 되는지를 이어서 설명합니다.
+
+- [운영자 가이드](docs/admin_guide.md) — 설치, 설정 파일과 자격증명, 인증·권한 설계, 크론 운영, 실패 판별
+- [사용자 가이드](docs/user_guide.md) — 쿼리 실행, SQL 템플릿, 대화형 셸, S3 다루기, 막혔을 때
+
 올린 파일을 Greenplum에서 읽어들이는 쪽은 이 저장소의 코드가 아니라 Greenplum
-설정입니다. 그 절차를 따로 정리해 두었습니다.
+설정입니다. 그 절차도 따로 정리해 두었습니다.
 
 - [S3 외부 테이블로 읽기](docs/s3_external_table.md) — `s3.conf` 배포, 외부 테이블 작성, 파일 분할, 오류 허용
 - [PXF로 S3 읽기 설정](docs/pxf.md) — `pxf-profiles.xml`, `s3-site.xml`, 외부 테이블 LOCATION
